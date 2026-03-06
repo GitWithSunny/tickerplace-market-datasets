@@ -28,11 +28,11 @@ Example comparisons include:
 
 ## Example Companies
 
-- Apple Inc.
-- Nvidia Corporation
-- Microsoft
-- Amazon
-- Tesla
+- Apple Inc.https://tickerplace.com/company/AAPL
+- Nvidia Corporation https://tickerplace.com/company/NVDA
+- Microsoft https://tickerplace.com/company/MSFT
+- Amazon https://tickerplace.com/company/AMZN
+- Tesla https://tickerplace.com/company/TSLA
 
 ## Use Cases
 
